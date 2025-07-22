@@ -1,8 +1,6 @@
-# VibeCoding 
+# Vibe Coding 
 
 <img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/6bd4f7a9-8ad9-4e43-acc8-7246ac970bc6" />
-
-Me
 
 _ME_: Explain this codebase
 
